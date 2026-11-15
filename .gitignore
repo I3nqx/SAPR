@@ -1,0 +1,24 @@
+﻿# Сборочные артефакты Quartus
+fpga/output_files/
+db/
+incremental_db/
+simulation/
+*.qws
+*.bak
+*.smsg
+*.jdi
+
+# ModelSim
+work/
+modelsim_local.ini
+transcript
+vsim.wlf
+*.vcd
+
+# Python
+__pycache__/
+*.pyc
+
+# Прочее
+Thumbs.db
+.DS_Store
